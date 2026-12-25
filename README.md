@@ -1,4 +1,5 @@
 # HolyAssemblyx86_x64
+
 HolyAssembly x86_64
 
 A small assembly-style programming language for learning how computers work.
@@ -58,5 +59,6 @@ Roadmap
 memory and arrays
 file handling
 a compiler to x86_64
+later: a standalone assembly-style language, independent of Python, added to TempleOS
 
-SOON!!!!
+SOON!!!
