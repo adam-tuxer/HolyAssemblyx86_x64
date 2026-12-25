@@ -23,6 +23,7 @@ Commands
 In the table, r is a register, while x and y are registers or numbers.
 
 Command	What it does
+
 mov r, x	puts x into r
 add, sub, mul r, x	adds, subtracts, multiplies
 div r, x	divides, rounding down
